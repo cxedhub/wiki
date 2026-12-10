@@ -48,16 +48,20 @@ Ask whether two bicycles moving east at the same speed get closer together. Draw
 
 ### A — Assemble (I Do → We Do → You Do)
 
-**I Do — Teacher Demonstrates:**  
+**I Do — Teacher Demonstrates:**
+
 Open the [PlayDrop orbital docking simulation](https://www.playdrop.ai/create/learn/make-an-orbital-docking-game#playtest). Show the ship, rotating station, and port. Ask the class why the orange relative-speed value can be nonzero even when the ship’s white speed starts at zero. Use the visible cyan arrow to identify the port’s motion. The simulator is a simplified two-dimensional model. It uses a modeled docking threshold of less than 2 units per second and alignment within 10 degrees.
 
-**We Do — Guided Practice:**  
+**We Do — Guided Practice:**
+
 Use reset to start each run from the same position. Pick a direction and agree on one consistent observation interval, such as three seconds after releasing the thrust button. Use keyboard arrow controls with focus inside the simulator, or press the visible on-screen rotation and thrust arrows. Point out the readout at the start and after a short thrust pulse. Ask students to describe what the ship does after the pulse ends and how the orange relative-speed value compares with the white ship-speed value. In a sample desktop run with a half-second pulse, ship speed was about 6.0 when thrust stopped and remained about 6.0 three seconds later. The port speed was about 9.1 throughout, while the relative-speed reading changed from about 12.7 to 10.3 as the port continued to rotate. Exact values depend on timing.
 
-**You Do — Independent/Group Practice:**  
+**You Do — Independent/Group Practice:**
+
 In pairs, give one person the controls and the other the recording sheet; switch roles after two trials. Reset for each trial. Keep the initial orientation and observation interval as similar as you can. Compare two runs by changing only the duration of the thrust pulse (for example, about half a second versus one second). Record thrust duration, white ship speed, cyan port speed, orange relative speed and whether the ship coasted or contacted the station. If contact interrupts the measurement, make both pulses shorter and repeat. Draw the directions of the ship and port velocity arrows for one run; explain why subtracting only speed magnitudes can give the wrong answer when directions differ.
 
-**Materials Needed:**  
+**Materials Needed:**
+
 One web browser per pair, or one projected browser for a shared class trial; a timer; paper or a table with columns for pulse duration, ship speed, port speed, relative speed, and observation. The linked simulation is playable without an account or installation. For learners who cannot use the controls, offer a partner-operated or teacher-projected trial and read the three numeric values aloud.
 
 ### F — Fortify (Verify Understanding)
