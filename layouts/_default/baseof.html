@@ -28,6 +28,10 @@
     .cxed-cite{padding:.75rem 1.5rem;text-align:center;font-size:.72rem;color:#e2e8f0;line-height:1.5}
     .cxed-cite strong{color:#f8fafc}.cxed-cite a{color:#93c5fd;text-decoration:none}.cxed-cite a:hover{text-decoration:underline}
     .cxed-cite .funding{font-size:.65rem;color:#cbd5e1;margin-top:.4rem}
+    .cxed-bibtex{margin-top:.35rem}
+    .cxed-bibtex summary{cursor:pointer;color:#93c5fd}
+    .cxed-bibtex pre{display:inline-block;max-width:100%;overflow-x:auto;margin:.4rem auto 0;padding:.6rem .8rem;text-align:left;
+      background:#0f172a;color:#e2e8f0;border-radius:4px;font-family:'JetBrains Mono',monospace;font-size:.68rem;line-height:1.45}
     /* Dark mode overrides for inline styles */
     [data-theme="dark"] .lesson-standards{background:#1e1e1e;border-color:#333}
     [data-theme="dark"] .lesson-standards h3{color:#e8e6e1;border-bottom-color:#FFC904}
@@ -36,6 +40,7 @@
     [data-theme="dark"] .standard-code{background:#2a2040;color:#d8b4fe}
     [data-theme="dark"] a.standard-code:hover{background:#6a1b9a;color:#fff}
     [data-theme="dark"] .cxed-cite a{color:#FFC904}
+    [data-theme="dark"] .cxed-bibtex summary{color:#FFC904}
   </style>
   <script>
     // Apply theme immediately to prevent flash
@@ -72,8 +77,18 @@
       <p>&copy; 2019&ndash;2026 CX Ed Hub &mdash; Computing + X Educator Hub</p>
       <p>Developed by <strong>Dr. Andrea C. Borowczak</strong> &amp; <strong>Dr. Mike Borowczak</strong> &middot; University of Central Florida</p>
       <div class="cxed-cite">
-        <strong>Recommended Citation:</strong> Borowczak, A.C. &amp; Borowczak, M. (2026). <em>CxEd Hub: Cross-Disciplinary Computing-Integrated K-12 Lesson Plans.</em> 
-        Retrieved from <a href="https://cxedhub.github.io/wiki/">https://cxedhub.github.io/wiki/</a>
+        <strong>Recommended Citation:</strong> Borowczak, M. &amp; Borowczak, A.C. (2026). <em>CxEd Hub: Cross-Disciplinary Computing-Integrated K-12 Lesson Plans.</em>
+        Retrieved from <a href="https://cxedhub.com/">https://cxedhub.com</a>
+        <details class="cxed-bibtex">
+          <summary>BibTeX</summary>
+          {{/* &#123; is a literal opening brace: a doubled brace in this file would start a Hugo template action. */}}
+          <pre><code>@misc{borowczak2026cxedhub,
+  author       = {Borowczak, Mike and Borowczak, Andrea C.},
+  title        = &#123;{CxEd Hub}: Cross-Disciplinary Computing-Integrated {K-12} Lesson Plans},
+  year         = {2026},
+  howpublished = {\url{https://cxedhub.com}}
+}</code></pre>
+        </details>
         <div class="funding">Supported by
           <a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=1923542">WYSLICE NSF DRL Grant #1923542</a>,
           <a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2055621">WySTACK NSF CISE/CNS Award #2055621</a>,

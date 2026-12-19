@@ -18,10 +18,10 @@
     '<strong style="color:#f8fafc;display:block;margin-bottom:4px;' +
     'font-size:0.72rem;text-transform:uppercase;letter-spacing:.8px;">' +
     'How to Credit</strong>' +
-    'Borowczak, A.C. &amp; Borowczak, M. (2026). ' +
+    'Borowczak, M. &amp; Borowczak, A.C. (2026). ' +
     '<em>CxEd Hub: Cross-Disciplinary Computing-Integrated K-12 Lesson Plans.</em> ' +
-    'Retrieved from <a href="https://cxedhub.github.io/wiki/" ' +
-    'style="color:#93c5fd;text-decoration:none;">https://cxedhub.github.io/wiki/</a>. ' +
+    'Retrieved from <a href="https://cxedhub.com/" ' +
+    'style="color:#93c5fd;text-decoration:none;">https://cxedhub.com</a>. ' +
     'Licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/" ' +
     'style="color:#93c5fd;text-decoration:none;">CC BY-SA 4.0</a>.';
 

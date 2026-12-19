@@ -12,8 +12,8 @@ NOTE: On real hardware, temperature() reads the CPU die, not ambient air
 and follows the simulator's temperature slider.
 
 How to credit:
-  Borowczak, A.C. & Borowczak, M. (2026). CxEd Hub: Cross-Disciplinary
-  Computing-Integrated K-12 Lesson Plans. https://cxedhub.github.io/wiki/
+  Borowczak, M. & Borowczak, A.C. (2026). CxEd Hub: Cross-Disciplinary
+  Computing-Integrated K-12 Lesson Plans. https://cxedhub.com
   Licensed under CC BY-SA 4.0.
 """
 from microbit import *
