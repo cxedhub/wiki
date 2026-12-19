@@ -9,8 +9,8 @@ Pair with 04_aggregator_threshold.py on the same radio group. Change
 SENDER_ID on a second micro:bit (e.g. "2") to build a two-sender mesh.
 
 How to credit:
-  Borowczak, A.C. & Borowczak, M. (2026). CxEd Hub: Cross-Disciplinary
-  Computing-Integrated K-12 Lesson Plans. https://cxedhub.github.io/wiki/
+  Borowczak, M. & Borowczak, A.C. (2026). CxEd Hub: Cross-Disciplinary
+  Computing-Integrated K-12 Lesson Plans. https://cxedhub.com
   Licensed under CC BY-SA 4.0.
 """
 from microbit import *

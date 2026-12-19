@@ -14,8 +14,8 @@ Pair with one or more copies of 03_sensor_node_multi.py on the same
 RADIO_GROUP (with distinct SENDER_IDs).
 
 How to credit:
-  Borowczak, A.C. & Borowczak, M. (2026). CxEd Hub: Cross-Disciplinary
-  Computing-Integrated K-12 Lesson Plans. https://cxedhub.github.io/wiki/
+  Borowczak, M. & Borowczak, A.C. (2026). CxEd Hub: Cross-Disciplinary
+  Computing-Integrated K-12 Lesson Plans. https://cxedhub.com
   Licensed under CC BY-SA 4.0.
 """
 from microbit import *
